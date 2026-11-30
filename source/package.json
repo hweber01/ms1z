@@ -1,0 +1,8 @@
+{
+  "name": "goal-first-planning-course",
+  "private": true,
+  "description": "Build scripts for the Goal-First Planning course documents",
+  "dependencies": {
+    "docx": "9.7.1"
+  }
+}
