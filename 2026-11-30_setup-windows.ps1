@@ -69,8 +69,12 @@ if (Test-Path (Join-Path $ProjectPath '.git')) {
     git -C $ProjectPath checkout $Branch
     git -C $ProjectPath pull --ff-only origin $Branch
 }
+elseif ((Test-Path $ProjectPath) -and -not (Get-ChildItem -Force $ProjectPath | Select-Object -First 1)) {
+    # Folder exists and is empty: clone straight into it
+    git clone --branch $Branch $RepoUrl $ProjectPath
+}
 elseif (Test-Path $ProjectPath) {
-    Write-Host "The folder $ProjectPath exists but is not a Git project." -ForegroundColor Red
+    Write-Host "The folder $ProjectPath exists, is not empty, and is not a Git project." -ForegroundColor Red
     Write-Host 'Rename or move it, or run the script with a different folder name, for example:'
     Write-Host '  powershell -ExecutionPolicy Bypass -File .\2026-11-30_setup-windows.ps1 -Folder course'
     exit 1
