@@ -2,6 +2,8 @@
 
 ## פעם אחת
 
+במחשב Windows אפשר להריץ את הסקריפט `2026-11-30_setup-windows.ps1`, שעושה את כל השלבים לבד. ההוראות הידניות למטה הן חלופה.
+
 1. מורידים את הריפו מ-GitHub:
    ```
    git clone https://github.com/hweber01/ms1z.git
