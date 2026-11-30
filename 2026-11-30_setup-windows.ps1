@@ -5,14 +5,14 @@
 
   What it does:
     1. Checks that Git, Node.js (with npm) and Python are installed.
-    2. Downloads the project from GitHub into I:\digital_courses\goal-first-planning
+    2. Downloads the project from GitHub into I:\PROJECTS\DIGITAL COURSES\goal-first-planning
        (or updates it, if it is already there) and switches to the working branch.
     3. Installs the libraries the build scripts need (docx for Node, openpyxl for Python).
     4. Runs a test build of section 1 into a temporary folder, to prove everything works.
     5. Opens the project folder in VS Code.
 
   How to run (in PowerShell):
-    cd I:\digital_courses
+    cd "I:\PROJECTS\DIGITAL COURSES"
     powershell -ExecutionPolicy Bypass -File .\2026-11-30_setup-windows.ps1
 
   Safe to run more than once. It never deletes your files.
@@ -20,7 +20,7 @@
 #>
 
 param(
-    [string]$Root    = 'I:\digital_courses',
+    [string]$Root    = 'I:\PROJECTS\DIGITAL COURSES',
     [string]$Folder  = 'goal-first-planning',
     [string]$RepoUrl = 'https://github.com/hweber01/ms1z.git',
     [string]$Branch  = 'claude/modest-fermi-gvw5vb'

@@ -1,5 +1,7 @@
 # Goal-First Planning: Udemy course project
 
+Local project folder on the user's Windows machine: `I:\PROJECTS\DIGITAL COURSES\goal-first-planning`
+
 This repository holds everything for an online course the user is building and plans to sell on Udemy.
 Read this file fully before working. It records decisions already made with the user. Do not reopen them unless the user asks.
 
@@ -60,7 +62,7 @@ Examples used in the course: lunch (warm-up, runs through the course), work case
 | `2026-11-19_course-outline.xlsx` | Full outline: 44 lessons in 9 sections, minutes (estimates), preview flags, status. Summary sheet uses formulas |
 | `2026-11-20_section-NN-script.docx` | Review scripts per section (Slide / Narration tables, worksheets, quizzes) |
 | `2026-11-20_narration/` | Production files: `lesson-X.Y.txt` narration only, `worksheet-X.Y.txt` |
-| `2026-11-30_setup-windows.ps1` | One-time Windows setup: clone to I:\digital_courses\goal-first-planning, install libraries, test build, open VS Code |
+| `2026-11-30_setup-windows.ps1` | One-time Windows setup: clone to I:\PROJECTS\DIGITAL COURSES\goal-first-planning, install libraries, test build, open VS Code |
 | `2026-11-19_lesson-01-script.docx` | Old lesson 1 script, superseded by section 1. Kept, not deleted |
 | `source/content/section-NN.json` | Source of truth for each section's lessons |
 | `source/build_section.js` | Builds a section's review .docx and narration files from its JSON |
