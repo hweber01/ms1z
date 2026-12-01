@@ -27,7 +27,7 @@ Read this file fully before working. It records decisions already made with the 
 - Positioning: category is planning and delegation for new managers. The word "military" is NOT in titles or the method name. The military origin appears only as one credibility line: "built on principles military planners have used for a long time". The user does not want to reveal personal military background.
 - Free preview lessons (1.1, 1.2, 2.1) give the "why" and the outcomes, never the method steps.
 - Whole product: course videos, workbook with worksheets, templates, one-page summary sheet.
-- Taxes and business: the user is a US citizen. Sales, payouts and taxes are handled in the US only (W-9, US tax rules). Not related to Israel.
+- Business: the course is sold through the user's company, Out of the Box. Payouts go to the company account. US only. The user handles taxes and does not need tax explanations.
 
 ## The method
 
